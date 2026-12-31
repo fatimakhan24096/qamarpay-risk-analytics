@@ -18,9 +18,11 @@
 ## Answer for Omar
 
 - A 0.21 Fraud rate was recorded for the period from 1 July to 27 Dec 2026.
-- Approx 6 million transactions were recorded, out of which 7200 were fraudulent.
-- Fraud amount was highest in July and declined in Decemeber.
+- Approx 0.6 million transactions were recorded, out of which 7200 were fraudulent.
 - Highest fraud amount of 1.5 Million Euros was recorded in the Travel category.
+-  Food, Transportation and Digital content categories recorded no Fraud.
+-  Transportation has 0.5 Million transactions with fraud rate of 0%.
+-  Top 3 categories with most fraudulent transactions are Sports and toys, Health, Wellness and beauty.
 
 ## Dashboard changes
 
