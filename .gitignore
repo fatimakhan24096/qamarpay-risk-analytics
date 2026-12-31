@@ -1,0 +1,21 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large source data
+banksim.csv
+*.csv
+
+# Power BI files stay local; commit screenshots instead
+*.pbix
+
+# OS files
+Thumbs.db
+.DS_Store
